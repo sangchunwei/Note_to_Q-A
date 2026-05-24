@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: note-to-qa
+Version: 0.1.0
+Summary: 将笔记文档转换为结构化 Q&A 文档的 CLI 工具
+Requires-Python: >=3.10
+Requires-Dist: openai>=1.0.0
+Requires-Dist: pydantic>=2.0.0

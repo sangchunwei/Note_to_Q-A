@@ -1,0 +1,4 @@
+FastAPI 中路径参数和查询参数的区别？
+什么是 Pydantic 模型？在 FastAPI 中如何使用？
+FastAPI 的响应模型有什么作用？
+FastAPI 的依赖注入如何工作？

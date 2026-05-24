@@ -1,0 +1,15 @@
+[project]
+name = "note-to-qa"
+version = "0.1.0"
+description = "将笔记文档转换为结构化 Q&A 文档的 CLI 工具"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+note-to-qa = "note_to_qa.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,2 @@
+[console_scripts]
+note-to-qa = note_to_qa.cli:main

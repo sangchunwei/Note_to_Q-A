@@ -1,0 +1,16 @@
+pyproject.toml
+src/note_to_qa/__init__.py
+src/note_to_qa/cli.py
+src/note_to_qa/formatter.py
+src/note_to_qa/llm_client.py
+src/note_to_qa/parser.py
+src/note_to_qa/qa_generator.py
+src/note_to_qa/types.py
+src/note_to_qa.egg-info/PKG-INFO
+src/note_to_qa.egg-info/SOURCES.txt
+src/note_to_qa.egg-info/dependency_links.txt
+src/note_to_qa.egg-info/entry_points.txt
+src/note_to_qa.egg-info/requires.txt
+src/note_to_qa.egg-info/top_level.txt
+tests/test_formatter.py
+tests/test_parser.py
